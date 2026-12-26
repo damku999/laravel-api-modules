@@ -3,8 +3,8 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/webmonks/laravel-api-modules.svg?style=flat-square)](https://packagist.org/packages/webmonks/laravel-api-modules)
 [![Total Downloads](https://img.shields.io/packagist/dt/webmonks/laravel-api-modules.svg?style=flat-square)](https://packagist.org/packages/webmonks/laravel-api-modules)
 [![MIT Licensed](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](LICENSE)
-[![Laravel](https://img.shields.io/badge/Laravel-8.x%20to%2012.x-ff2d20?style=flat-square&logo=laravel)](https://laravel.com)
-[![PHP](https://img.shields.io/badge/PHP-7.4%20to%208.3-777bb4?style=flat-square&logo=php)](https://php.net)
+[![Laravel](https://img.shields.io/badge/Laravel-8.x%20to%2013.x-ff2d20?style=flat-square&logo=laravel)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-7.4%20to%208.5-777bb4?style=flat-square&logo=php)](https://php.net)
 
 **A powerful SOLID-principle Laravel modular code generator specifically designed for API-first projects.**
 
@@ -38,10 +38,16 @@ Transform your Laravel development with intelligent module generation that creat
 
 ### Requirements
 
-| Component   | Version                                           |
-| ----------- | ------------------------------------------------- |
-| **PHP**     | `^7.4` \| `^8.0` \| `^8.1` \| `^8.2` \| `^8.3`    |
-| **Laravel** | `^8.0` \| `^9.0` \| `^10.0` \| `^11.0` \| `^12.0` |
+| Laravel | PHP that Laravel supports | This package |
+|---|---|---|
+| 13 | 8.3 to 8.5 | Tested on PHP 8.5 |
+| 12 | 8.2 to 8.5 | Tested on PHP 8.4 |
+| 11 | 8.2 to 8.4 | Allowed, not tested |
+| 10 | 8.1 to 8.3 | Tested on PHP 8.1 |
+| 9 | 8.0 to 8.2 | Allowed, not tested |
+| 8 | 7.3 to 8.1 | Tested on PHP 7.4 |
+
+**Interactive guide:** open [`docs/index.html`](docs/index.html) in a browser, pick your Laravel version and copy the matching steps.
 
 ### Quick Install
 
@@ -499,3 +505,11 @@ This package is open-sourced software licensed under the [MIT License](LICENSE).
 [⭐ Give us a star](https://github.com/damku999/laravel-api-modules) • [📦 View on Packagist](https://packagist.org/packages/webmonks/laravel-api-modules) • [🐛 Report Issues](https://github.com/damku999/laravel-api-modules/issues)
 
 </div>
+
+## About WebMonks Technologies
+
+<a href="https://webmonks.in"><img src="docs/webmonks-technologies.png" alt="WebMonks Technologies" height="48"></a>
+
+[WebMonks Technologies](https://webmonks.in) has built web apps, mobile apps and SaaS products since 2012, from Ahmedabad, India. Need help with a Laravel project? [Get in touch](https://webmonks.in) or email [info@webmonks.in](mailto:info@webmonks.in).
+
+Our other Laravel packages: [Laravel Log Viewer](https://github.com/damku999/LaraLogViewer), [Exception Email](https://github.com/damku999/excptionemail), [Exception Notifier](https://github.com/damku999/exception-notifier), [Laravel Odoo](https://github.com/damku999/laravelodoo), [Webmonks Support](https://github.com/damku999/support), [Laravel 2FA](https://github.com/webmonks-technologies/laravel-2fa).

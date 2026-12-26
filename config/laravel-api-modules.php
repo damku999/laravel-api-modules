@@ -5,7 +5,7 @@ return [
     'core_interfaces_dir' => 'app/Core/Interfaces',
     'namespace' => 'App\\Modules',
     'interface_namespace' => 'App\\Core\\Interfaces',
-    'stubs_path' => base_path('stubs/laravel-api-modules'),
+    'stubs_path' => null, // null: published stubs if present, otherwise the package's own
     'publish_stubs' => true,
     'auto_discover_routes' => true,
     'generate_migration' => true,  // Generate migration files for models

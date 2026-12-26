@@ -12,8 +12,6 @@ yarn-error.log
 /.vscode
 .php-cs-fixer.cache
 composer.lock
-.claude/
-/claudedocs
 .phpunit.cache/test-results
 /.phpunit.cache
 .phpunit.cache/test-results
