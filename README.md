@@ -47,7 +47,7 @@ Transform your Laravel development with intelligent module generation that creat
 | 9 | 8.0 to 8.2 | Allowed, not tested |
 | 8 | 7.3 to 8.1 | Tested on PHP 7.4 |
 
-**Interactive guide:** open [`docs/index.html`](docs/index.html) in a browser, pick your Laravel version and copy the matching steps.
+**[Open the interactive guide](https://damku999.github.io/laravel-api-modules/)** to pick your Laravel version and copy the matching steps.
 
 ### Quick Install
 
