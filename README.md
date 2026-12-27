@@ -2,6 +2,7 @@
 
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/webmonks/laravel-api-modules.svg?style=flat-square)](https://packagist.org/packages/webmonks/laravel-api-modules)
 [![Total Downloads](https://img.shields.io/packagist/dt/webmonks/laravel-api-modules.svg?style=flat-square)](https://packagist.org/packages/webmonks/laravel-api-modules)
+[![Stars](https://img.shields.io/github/stars/damku999/laravel-api-modules?style=flat-square&label=stars)](https://github.com/damku999/laravel-api-modules)
 [![MIT Licensed](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](LICENSE)
 [![Laravel](https://img.shields.io/badge/Laravel-8.x%20to%2013.x-ff2d20?style=flat-square&logo=laravel)](https://laravel.com)
 [![PHP](https://img.shields.io/badge/PHP-7.4%20to%208.5-777bb4?style=flat-square&logo=php)](https://php.net)
